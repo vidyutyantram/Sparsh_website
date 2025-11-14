@@ -7,8 +7,8 @@ import { useState, useEffect } from "react"
 export function HeroSection() {
   const [currentImage, setCurrentImage] = useState(0)
   const images = [
-    { src: "/images/brochure-front.jpg", alt: "SPARSH Smart Switches - Front Brochure" },
-    { src: "/images/brochure-back.jpg", alt: "SPARSH Smart Switches - Product Details" },
+    { src: "/images/brochure-front3.jpg", alt: "SPARSH Smart Switches - Front Brochure" },
+    { src: "/images/brochure-back3.jpg", alt: "SPARSH Smart Switches - Product Details" },
   ]
 
   useEffect(() => {

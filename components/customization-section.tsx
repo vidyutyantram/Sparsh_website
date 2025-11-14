@@ -5,11 +5,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
 const frameColors = [
-  { name: "Copper", color: "#B87333", hex: "#B87333" },
-  { name: "Gold", color: "#FFD700", hex: "#FFD700" },
+  { name: "Rose Gold", color: "#C28872", hex: "#C28872" },
+  { name: "Gold", color: "#fce624ff", hex: "#fce624ff" },
   { name: "Silver", color: "#C0C0C0", hex: "#C0C0C0" },
   { name: "Black", color: "#000000", hex: "#000000" },
-  { name: "White", color: "#FFFFFF", hex: "#FFFFFF" },
+  { name: "Chrome", color: "#FFFFFF", hex: "#FFFFFF" },
 ]
 
 const panelColors = [
@@ -17,16 +17,16 @@ const panelColors = [
   { name: "White", color: "#FFFFFF", hex: "#FFFFFF" },
   { name: "Grey", color: "#6B7280", hex: "#6B7280" },
   { name: "Black", color: "#000000", hex: "#000000" },
-  { name: "Green", color: "#10B981", hex: "#10B981" },
+  { name: "Gold", color: "#fce624ff", hex: "#fce624ff" },
 ]
 
 const switchConfigurations = [
-  { count: 2, name: "2M", width: "w-32", height: "h-32", layout: "grid-cols-2" },
-  { count: 4, name: "4M", width: "w-32", height: "h-32", layout: "grid-cols-2" },
-  { count: 6, name: "6M", width: "w-48", height: "h-32", layout: "grid-cols-3" },
-  { count: 8, name: "8M", width: "w-48", height: "h-40", layout: "grid-cols-4" },
-  { count: 12, name: "12M", width: "w-64", height: "h-48", layout: "grid-cols-4" },
-  { count: 18, name: "18M", width: "w-80", height: "h-64", layout: "grid-cols-6" },
+  { count: 2, name: "2M", width: "w-32", height: "h-32", layout: "grid-cols-2" }, 
+  { count: 4, name: "4M", width: "w-32", height: "h-32", layout: "grid-cols-2" }, 
+  { count: 6, name: "6M", width: "w-48", height: "h-32", layout: "grid-cols-3" }, 
+  { count: 8, name: "8M", width: "w-48", height: "h-40", layout: "grid-cols-4" }, 
+  { count: 12, name: "12M", width: "w-64", height: "h-48", layout: "grid-cols-4" }, 
+  { count: 18, name: "18M", width: "w-80", height: "h-64", layout: "grid-cols-6" }
 ]
 
 export function CustomizationSection() {

@@ -7,18 +7,18 @@ const pricingPlans = [
   {
     title: "1BHK Package",
     series: [
-      { name: "Premium", price: "₹24,500", originalPrice: "₹25,000" },
-      { name: "Edge", price: "₹25,500", originalPrice: "₹26,100" },
-      { name: "Royal Edge", price: "₹36,005", originalPrice: "₹36,705" },
+      { name: "Premium", price: "₹25,000", originalPrice: "₹33,334" },
+      { name: "Edge", price: "₹26,100", originalPrice: "₹34,800" },
+      { name: "Royal Edge", price: "₹36,705", originalPrice: "₹48,940" },
     ],
     includes: ["13 Light Controls", "3 Fan Controls", "3 AC Control", "2 IR Remote Included", "Automation - APP control"],
   },
   {
     title: "2BHK Package",
     series: [
-      { name: "Premium", price: "₹33,300", originalPrice: "₹33,900" },
-      { name: "Edge", price: "₹34,700", originalPrice: "₹35,400" },
-      { name: "Royal Edge", price: "₹49,055", originalPrice: "₹49,855" },
+      { name: "Premium", price: "₹33,900", originalPrice: "₹45,200" },
+      { name: "Edge", price: "₹35,400", originalPrice: "₹47,200" },
+      { name: "Royal Edge", price: "₹49,855", originalPrice: "₹66,474" },
     ],
     includes: [
       "18 Light Controls",
@@ -32,9 +32,9 @@ const pricingPlans = [
   {
     title: "3BHK Package",
     series: [
-      { name: "Premium", price: "₹42,100", originalPrice: "₹42,800" },
-      { name: "Edge", price: "₹43,900", originalPrice: "₹44,700" },
-      { name: "Royal Edge", price: "₹62,105", originalPrice: "₹63005" },
+      { name: "Premium", price: "₹42,800", originalPrice: "₹57,067" },
+      { name: "Edge", price: "₹44,700", originalPrice: "₹59,600" },
+      { name: "Royal Edge", price: "₹63,005", originalPrice: "₹84,007" },
     ],
     includes: [
       "23 Light Controls",
